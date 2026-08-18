@@ -1,3 +1,5 @@
+
+
 # TJU Thesis Review Kit
 
 为天津大学本科毕业设计（论文）准备的一套更实用的开源辅助工具：把零散的毕设经验整理成可复用的 Cursor、Codex、Claude Code 规则与技能、Prompt 和 `LaTeX` starter，帮助同学们更高效地完成论文自查、格式整改和送审前 review。
@@ -93,7 +95,7 @@ tju-thesis-review-kit/
 
 推荐先从这些问法开始：
 
-- “请按天津大学本科毕业论文规范 review 我的 LaTeX 仓库。”
+- “请按天津大学本科毕业设计（论文）规范 review 我的 LaTeX 仓库。”
 - “请重点检查图表、摘要和参考文献是否符合送审要求。”
 - “请做送审前最后一轮总检，输出问题清单和剩余风险。”
 
